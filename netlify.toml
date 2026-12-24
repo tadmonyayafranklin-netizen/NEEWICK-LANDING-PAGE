@@ -1,0 +1,5 @@
+# Plain static site: no build step, files are served from the repository root.
+# The empty command overrides the build command set in the Netlify UI.
+[build]
+  command = ""
+  publish = "."
