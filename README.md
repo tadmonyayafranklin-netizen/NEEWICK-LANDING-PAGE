@@ -12,7 +12,7 @@ A static landing page for **Neewick**, a free Android app for creating and shari
 ├── ASSETS/
 │   ├── ICON.png        # Neewick app/brand icon (41×41 PNG)
 │   └── PROTOTYPE.png   # App prototype screenshot shown in the hero (512×540 PNG)
-└── NEEWICK.apk         # Android app package (~21 MB, version 1.0, com.wishcards.app)
+└── NEEWICK.apk         # Android app package (~13 MB, version 1.1, com.wishcards.app)
 ```
 
 ## The app
@@ -42,12 +42,15 @@ The page loads Google Fonts (`DM Sans` and `Playfair Display`), so an internet c
 2. Open the file to install. Your device may ask you to allow installation from unknown sources (browser or file manager).
 3. Launch Neewick, pick a design, write your wish, and save or share the card.
 
-The APK is a debug build of `com.wishcards.app` (version 1.0).
+The APK is a debug build of `com.wishcards.app` (version 1.1).
 
-## Known issues / setup notes
+## Card management and sharing
 
-- **Download links are inconsistent.** The header "Download" button points to `NEEWICK.apk`, which exists here, but the hero, pricing, and footer buttons point to `app/build/outputs/apk/debug/app-debug.apk`, which is not included in this directory. Fix by either updating those links to `NEEWICK.apk` or placing the debug APK at that path.
-- **Dormant preview code.** `script.js` includes handlers for a live card customizer (`#wishInput`, `.theme-chip`, `.card-preview`) that are not currently rendered in `index.html`. The "Try the card preview" / "Make a preview" links currently scroll to the static prototype image (`#demo`).
+- Open a card from **Saved** or **Gallery** and choose **Edit** to restore its message, colors, template, typography, and alignment.
+- Choose **Delete** to remove a saved card after confirmation.
+- Open **Settings → Share app** to send the APK through Bluetooth, Quick Share, Xender, or another installed sharing handler. The available options depend on the apps installed on the device.
+
+The current Android version is **1.1**.
 
 ## Support
 
